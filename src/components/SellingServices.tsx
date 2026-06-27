@@ -3,26 +3,30 @@ import Image from "next/image";
 const services = [
   {
     eyebrow: "PROFESSIONAL PHOTOS",
-    heading: "We come to you",
-    body: "Book our free photo service and we'll come out to shoot your rig. You don't have to lift a finger.",
+    heading: "Shot on location",
+    body: "Book our free photo service and we'll come out to photograph your vehicle. You don't have to lift a finger.",
+    cta: "Book a photo shoot",
     image: "/garage-photo.png",
   },
   {
     eyebrow: "LISTING SETUP",
-    heading: "Your listing, handled",
+    heading: "Listed and live",
     body: "We put the whole listing together and get it in front of buyers across the country.",
+    cta: "See a sample listing",
     image: "/garage-app.png",
   },
   {
     eyebrow: "PAPERWORK",
-    heading: "Bill of sale, done",
-    body: "We take care of the bill of sale and whatever else your department or city needs to close it out.",
+    heading: "Signed and closed",
+    body: "We handle the bill of sale and whatever else your department or city needs to close it out.",
+    cta: "Learn more",
     image: "/garage-bill.jpeg",
   },
   {
     eyebrow: "DEDICATED SUPPORT",
     heading: "A real person, start to finish",
-    body: "You'll have one person on our team, someone who knows fire service, with you the whole way.",
+    body: "You'll have one point of contact on our team who knows the industry, with you the whole way.",
+    cta: "Meet the team",
     image: "/garage-always.png",
   },
 ];
@@ -47,6 +51,9 @@ export default function SellingServices() {
                 <p className="text-[16px] sm:text-[17px] text-[var(--garage-secondary)] leading-[1.65] max-w-md">
                   {service.body}
                 </p>
+                <button className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-medium text-[var(--garage-orange)] border border-[var(--garage-orange)] rounded-full hover:bg-[var(--garage-orange)] hover:text-white transition-colors duration-200">
+                  {service.cta}
+                </button>
               </div>
               <div className={`flex items-center justify-center ${i % 2 === 1 ? "lg:order-1" : ""}`}>
                 <div className="relative w-full aspect-[4/3] bg-[var(--garage-light)] rounded-[var(--radius-2xl)] overflow-hidden">

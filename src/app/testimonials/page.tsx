@@ -24,31 +24,37 @@ const stories = [
     department: "Auburn Fire Rescue, MA",
     headline: "How Auburn turned a retiring engine into $312,000",
     image: "/garage-photo.png",
+
   },
   {
     department: "Burlington Fire Dept, VT",
     headline: "Burlington sold a rescue truck without leaving the station",
     image: "/garage-app.png",
+
   },
   {
     department: "Elsah-Salem FPD, IL",
     headline: "A small district found a buyer 1,200 miles away",
     image: "/firefighter-1.jpg",
+
   },
   {
     department: "Kent County EMS, MI",
     headline: "One ambulance sale funded two new medic units",
     image: "/firefighter-2.webp",
+
   },
   {
     department: "Pueblo Fire, CO",
     headline: "Pueblo sold a 2009 ladder truck in 11 days",
     image: "/firefighter-3.webp",
+
   },
   {
     department: "Madison Fire Dept, WI",
     headline: "How Madison cleared their lot and equipped a neighboring crew",
     image: "/firefighter-4.jpeg",
+
   },
 ];
 

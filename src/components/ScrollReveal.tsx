@@ -64,7 +64,6 @@ export default function ScrollReveal() {
             alt="Fire truck"
             fill
             className="object-cover object-center"
-            style={{ filter: "brightness(0.92)" }}
             priority
             sizes="100vw"
           />

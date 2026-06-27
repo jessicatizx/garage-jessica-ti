@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 
 const loadingSteps = [
@@ -35,9 +36,9 @@ const tiers = [
 ];
 
 const comps = [
-  { title: "2017 Pierce Enforcer Pumper", mileage: "38,000 mi", price: "$255,000", status: "Listed" },
-  { title: "2019 Pierce Velocity Pumper", mileage: "29,000 mi", price: "$310,000", status: "Listed" },
-  { title: "2016 E-ONE Cyclone Pumper", mileage: "52,000 mi", price: "$198,000", status: "Sold" },
+  { title: "2017 Pierce Enforcer Pumper", mileage: "38,000 mi", price: "$255,000", status: "Listed", image: "/hero-firetruck.png" },
+  { title: "2019 Pierce Velocity Pumper", mileage: "29,000 mi", price: "$310,000", status: "Listed", image: "/hero-v2-firetruck.png" },
+  { title: "2016 E-ONE Cyclone Pumper", mileage: "52,000 mi", price: "$198,000", status: "Sold", image: "/orange-firetruck.png" },
 ];
 
 function LoadingInterstitial({ onComplete }: { onComplete: () => void }) {
@@ -176,7 +177,7 @@ function AppraisalResult() {
       <div className="max-w-3xl mx-auto px-6 pb-10">
         <div className="bg-[var(--garage-light)] rounded-[var(--radius-xl)] p-6 sm:p-8">
           <h3 className="text-[1.0625rem] font-medium text-[var(--garage-dark)] mb-1">
-            Similar rigs on the market
+            Similar vehicles on the market
           </h3>
           <p className="text-[13px] text-[var(--garage-muted)] mb-5">
             Here's how yours stacks up against others listed or recently sold.
@@ -188,10 +189,14 @@ function AppraisalResult() {
                 key={comp.title}
                 className="bg-[var(--background)] rounded-[var(--radius-lg)] border border-[var(--garage-border)] p-4 hover:border-[var(--garage-muted)] transition-colors cursor-pointer"
               >
-                <div className="w-full h-24 bg-[var(--garage-light)] rounded-[var(--radius-md)] mb-3 flex items-center justify-center">
-                  <svg className="w-8 h-8 text-[var(--garage-muted)]/40" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5A2.25 2.25 0 0022.5 18.75V5.25A2.25 2.25 0 0020.25 3H3.75A2.25 2.25 0 001.5 5.25v13.5A2.25 2.25 0 003.75 21z" />
-                  </svg>
+                <div className="relative w-full h-24 rounded-[var(--radius-md)] mb-3 overflow-hidden">
+                  <Image
+                    src={comp.image}
+                    alt={comp.title}
+                    fill
+                    sizes="(max-width: 640px) 100vw, 280px"
+                    className="object-cover"
+                  />
                 </div>
                 <p className="text-[13px] font-medium text-[var(--garage-dark)]">{comp.title}</p>
                 <p className="text-[12px] text-[var(--garage-muted)] mt-0.5 mb-2">{comp.mileage}</p>
@@ -223,7 +228,7 @@ function AppraisalResult() {
               Download your report
             </button>
             <button className="w-full sm:w-auto px-7 py-3 text-[var(--garage-muted)] font-medium rounded-[var(--radius-lg)] hover:text-[var(--garage-dark)] transition-colors text-[14px]">
-              Talk to our team
+              Talk to our experts
             </button>
           </div>
 

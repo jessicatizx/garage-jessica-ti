@@ -12,7 +12,7 @@ export default function Hero() {
       {/* Centered hero content — generous negative space */}
       <div className="max-w-3xl mx-auto px-6 pt-14 sm:pt-20 pb-2 text-center">
         <p className="text-[13px] font-medium tracking-[0.08em] text-[var(--garage-orange)] uppercase mb-6">
-          Free Appraisal
+          Your Vehicle's Value
         </p>
         <h1 className="text-[2.75rem] sm:text-[3.5rem] lg:text-[4rem] font-medium text-[var(--garage-dark)] leading-[1.05] tracking-[-0.03em]">
           Know what your
@@ -32,7 +32,7 @@ export default function Hero() {
             Get my free appraisal
           </button>
           <button className="px-7 py-3 text-[var(--garage-text)] font-medium rounded-[var(--radius-lg)] hover:bg-[var(--garage-light)] transition-colors duration-200 text-[15px]">
-            Talk to our team
+            Talk to our experts
           </button>
         </div>
       </div>
