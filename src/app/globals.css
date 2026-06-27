@@ -1,26 +1,90 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Warm white background, charcoal text, restrained palette */
+  --background: #fcfbf9;
+  --foreground: #202124;
+  /* Desaturated premium orange — not a bright startup orange */
+  --garage-orange: #c0632f;
+  --garage-orange-hover: #a8542a;
+  --garage-orange-subtle: #f6efe9;
+  --garage-dark: #202124;
+  --garage-text: #202124;
+  --garage-secondary: #5f6166;
+  --garage-muted: #8a8d93;
+  --garage-light: #f5f3ef;
+  --garage-border: #e8e5df;
+  --garage-red: #b5402c;
+  --garage-red-dark: #7f1d1d;
+  --garage-green: #3f7d52;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-garage-orange: var(--garage-orange);
+  --color-garage-orange-hover: var(--garage-orange-hover);
+  --color-garage-orange-subtle: var(--garage-orange-subtle);
+  --color-garage-dark: var(--garage-dark);
+  --color-garage-text: var(--garage-text);
+  --color-garage-secondary: var(--garage-secondary);
+  --color-garage-muted: var(--garage-muted);
+  --color-garage-light: var(--garage-light);
+  --color-garage-border: var(--garage-border);
+  --color-garage-red: var(--garage-red);
+  --color-garage-red-dark: var(--garage-red-dark);
+  --color-garage-green: var(--garage-green);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.011em;
+}
+
+html {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes checkIn {
+  0% { opacity: 0; transform: scale(0.8); }
+  50% { transform: scale(1.1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
+
+.animate-check-in {
+  animation: checkIn 0.3s ease-out forwards;
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+::selection {
+  background: rgba(192, 99, 47, 0.14);
 }
