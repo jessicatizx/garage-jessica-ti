@@ -1,10 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
 
   return (
     <nav className="sticky top-0 z-50 bg-[var(--background)]/90 backdrop-blur-md border-b border-[var(--garage-border)]">
@@ -21,10 +23,10 @@ export default function Navbar() {
             <Link href="#" className="text-[14px] font-normal text-[var(--garage-secondary)] hover:text-[var(--garage-dark)] transition-colors">
               Sell
             </Link>
-            <Link href="/" className="text-[14px] font-medium text-[var(--garage-dark)]">
+            <Link href="/" className={`text-[14px] transition-colors ${pathname === "/" ? "font-medium text-[var(--garage-dark)]" : "font-normal text-[var(--garage-secondary)] hover:text-[var(--garage-dark)]"}`}>
               Appraisals
             </Link>
-            <Link href="#" className="text-[14px] font-normal text-[var(--garage-secondary)] hover:text-[var(--garage-dark)] transition-colors">
+            <Link href="/testimonials" className={`text-[14px] transition-colors ${pathname === "/testimonials" ? "font-medium text-[var(--garage-dark)]" : "font-normal text-[var(--garage-secondary)] hover:text-[var(--garage-dark)]"}`}>
               Testimonials
             </Link>
             <Link href="#" className="text-[14px] font-normal text-[var(--garage-secondary)] hover:text-[var(--garage-dark)] transition-colors">
@@ -65,8 +67,8 @@ export default function Navbar() {
         <div className="md:hidden border-t border-[var(--garage-border)] bg-[var(--background)] px-6 py-4 space-y-3">
           <Link href="#" className="block text-[14px] font-normal text-[var(--garage-secondary)]">Browse</Link>
           <Link href="#" className="block text-[14px] font-normal text-[var(--garage-secondary)]">Sell</Link>
-          <Link href="/" className="block text-[14px] font-medium text-[var(--garage-dark)]">Appraisals</Link>
-          <Link href="#" className="block text-[14px] font-normal text-[var(--garage-secondary)]">Testimonials</Link>
+          <Link href="/" className={`block text-[14px] ${pathname === "/" ? "font-medium text-[var(--garage-dark)]" : "font-normal text-[var(--garage-secondary)]"}`}>Appraisals</Link>
+          <Link href="/testimonials" className={`block text-[14px] ${pathname === "/testimonials" ? "font-medium text-[var(--garage-dark)]" : "font-normal text-[var(--garage-secondary)]"}`}>Testimonials</Link>
           <Link href="#" className="block text-[14px] font-normal text-[var(--garage-secondary)]">How it works</Link>
           <button className="w-full mt-2 px-4 py-2 text-[14px] font-medium text-white bg-[var(--garage-dark)] rounded-[var(--radius-md)]">
             Log in

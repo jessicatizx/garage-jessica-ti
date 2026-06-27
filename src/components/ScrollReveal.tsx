@@ -60,10 +60,11 @@ export default function ScrollReveal() {
         >
           <div className="absolute inset-0 bg-white" />
           <Image
-            src="/lightorange-garage.png"
+            src="/garage-final-orange.png"
             alt="Fire truck"
             fill
             className="object-cover object-center"
+            style={{ filter: "brightness(0.92)" }}
             priority
             sizes="100vw"
           />

@@ -4,8 +4,8 @@ import { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 
 const slides = [
-  { src: "/hero-v2-ambulance.png", alt: "Appraised ambulance, a 2021 Ford Transit" },
   { src: "/hero-v2-firetruck.png", alt: "Appraised fire truck, a 2018 Pierce Enforcer Pumper" },
+  { src: "/hero-v2-ambulance.png", alt: "Appraised ambulance, a 2021 Ford Transit" },
   { src: "/hero-v2-dumptruck.jpg", alt: "Appraised dump truck, a 2021 International HX" },
 ];
 
