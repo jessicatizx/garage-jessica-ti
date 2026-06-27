@@ -123,8 +123,8 @@ export default function TestimonialsPage() {
         </section>
 
         {/* Recovered value stories — layout inspired by Dovetail grid */}
-        <section className="max-w-6xl mx-auto px-6 pb-24 sm:pb-32">
-          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-10">
+        <section className="max-w-6xl mx-auto px-6 pb-16 sm:pb-24">
+          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-8">
             <div>
               <p className="text-[13px] font-medium tracking-[0.08em] text-[var(--garage-orange)] uppercase mb-3">
                 Their Stories
@@ -138,7 +138,7 @@ export default function TestimonialsPage() {
             </span>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-10">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-5 gap-y-7">
             {stories.map((story) => (
               <button key={story.department} className="group text-left">
                 <div className="relative w-full aspect-[4/3] rounded-[var(--radius-2xl)] overflow-hidden">
@@ -154,7 +154,7 @@ export default function TestimonialsPage() {
                     {story.department}
                   </p>
                 </div>
-                <p className="mt-4 text-[16px] font-medium text-[var(--garage-dark)] leading-[1.4] max-w-xs">
+                <p className="mt-3 text-[16px] font-medium text-[var(--garage-dark)] leading-[1.4] max-w-xs">
                   {story.headline}
                   <span className="inline-block ml-1 text-[var(--garage-muted)] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5">
                     ↘
